@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="envelope">
+                <div class="flap"></div>     <div class="pocket"></div>   <div class="letter">
+                    <div class="letter-text">
+                        <h2>¡Feliz día!</h2>
+                        <p>En este tu día quiero expresar mis más sinceros y buenos deseos, donde tengas la oportunidad de crear recuerdos con tu familia y los tuyos en tranquilidad y alegría</p>
+                        <p>Que los sueños y nuevas metas que tengas te traigan la experiencia y aprendizaje que requiere tu camino, recuerda que todo proceso al inicio es complejo asi que con tu convicción sé que superarás cada obstáculo</p>
+                        <p>Nunca abandones tu determinación ya que es lo que te hace grande y fuerte, sigue alimentando tu coraje y valentía porque es lo que te llevará muy lejos y que tu pasión siga haciendo crecer tus ilusiones...</p>
+                        <p>¡Espero que tengas un día increíble!</p>
+                        <button id="confetti-btn">✨ Pícale aquí  ✨</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="instruction">Toca el sobre hay algo para tú...</p>
+        <div id="image-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <img src="imagen1.png" alt="Sorpresa Especial" id="modal-img">
+                <a href="imagen1.png" download="Mi_Sorpresa_Especial.png" id="download-btn">Si la quieres guardar, pícale aquí :3</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
